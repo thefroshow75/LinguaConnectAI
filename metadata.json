@@ -1,0 +1,7 @@
+{
+  "name": "Copy of LinguaConnect AI",
+  "description": "A language learning application that uses the Gemini Live API to provide a real-time conversational AI partner for practice. Speak, get instant feedback, and improve your fluency.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
